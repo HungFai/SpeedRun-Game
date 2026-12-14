@@ -1,2 +1,2 @@
 Where to run the code:
-Go to src/GameFolder/GameRunner.java
+Run the file src/GameFolder/GameRunner.java
